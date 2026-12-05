@@ -19,3 +19,4 @@ This repository contains my C programming
 practice, learning journey and projects.
 
 Learning step by step!
+author-rutuja
